@@ -123,11 +123,6 @@ python .\scripts\gold\build_gold_payments.py
 
 Connect Power BI Desktop to the `gold` schema in Import mode. The report file stays on the local machine. The six pages are in `docs/dashboard_screenshots/`, and the measure definitions are in `docs/powerbi_measures.md`.
 
-## Current scope
-
-Built and checked against the warehouse: Bronze reload safety, all nine Silver tables, the Gold star, and the six Power BI pages.
-
-Still open on the report: a title on each page, and a page navigator on every page. The navigator is on the Commercial page only.
 
 Later, and not in this repository yet: simulated historical batches, Airflow, and AWS.
 
